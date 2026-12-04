@@ -178,6 +178,7 @@
   table.cat-side td.cs-amt.income{color:var(--income);}
   table.cat-side td.cs-amt.expense{color:var(--expense);}
   table.cat-side td.cs-div{border-left:1px solid var(--paper-line);}
+  #categoryCard .cs-cnt{display:none !important;}
   table.cat-side .cs-cnt{display:inline-block;margin-left:6px;padding:0 6px;border-radius:8px;background:#EDF2F8;color:var(--ink-soft);font-size:13.5px;font-weight:600;vertical-align:1px;white-space:nowrap;}
   table.cat-side td.c-empty{border-bottom-color:transparent;}
   table.cat-side td.c-group2{
@@ -2000,7 +2001,7 @@ function fitToOnePage(card){
     card.style.zoom = z; card.style.width = (186/z)+'mm';
     return card.getBoundingClientRect().height;
   };
-  let lo = 0.5, hi = 2.4;
+  let lo = 0.5, hi = 1.3;
   for(let i=0;i<14;i++){
     const mid = (lo+hi)/2;
     if(heightAt(mid) > maxH) hi = mid; else lo = mid;
